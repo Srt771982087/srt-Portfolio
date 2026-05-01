@@ -1,0 +1,91 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Tobias - UI/UX Designer">
+    <Navbar activeTab="home" />
+    
+    <div class="index">
+        <div class="hello">
+            <div class="title">
+                <div class="title-hi">Hi, 我是</div>
+                <a class="title-name" href="/about">袁帅</a>
+            </div>
+            <div class="hello-desc" id="typed"></div>
+        </div>
+        <div class="content-divider"></div>
+        <div class="quickly-link">
+            <div class="title-hi">请来了解一下我</div>
+            <div class="loader"></div>
+            <div class="link-card">
+                <svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewBox="0 0 8 8" fill="none">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M3.5 8V0H4.5V8H3.5Z" fill="#62616F"></path>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M8 4.5H0V3.5H8V4.5Z" fill="#62616F"></path>
+                </svg>
+                <div class="link-card-list">
+                    <div class="magical link-card-item">
+                        <a href="https://www.yuque.com/u33035953/szafhl?# 《Toby的知识库》" target="_blank">
+                            <img src="/assets/index/yuque.png" alt="">
+                            <div class="info">
+                                <div class="info-title">语雀</div>
+                                <div class="info-desc">我的知识库</div>
+                            </div>
+                            <div class="icon icon-arrow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                                    <path d="M10.55 7.58332H1.16663V6.41665H10.55L7.75415 3.62082L8.5791 2.79587L12.1645 6.3813C12.5062 6.72299 12.5062 7.27701 12.1645 7.61873L8.5791 11.2042L7.75415 10.3792L10.55 7.58332Z" fill="#B3B3C1"></path>
+                                </svg>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="magical link-card-item">
+                        <a href="/work">
+                            <img src="/assets/index/figma.png" alt="">
+                            <div class="info">
+                                <div class="info-title">作品集</div>
+                                <div class="info-desc">我参与过的项目</div>
+                            </div>
+                            <div class="icon icon-arrow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                                    <path d="M10.55 7.58332H1.16663V6.41665H10.55L7.75415 3.62082L8.5791 2.79587L12.1645 6.3813C12.5062 6.72299 12.5062 7.27701 12.1645 7.61873L8.5791 11.2042L7.75415 10.3792L10.55 7.58332Z" fill="#B3B3C1"></path>
+                                </svg>
+                            </div>
+                        </a>
+                    </div>
+                    <div class="magical link-card-item">
+                        <a href="/about">
+                            <img src="/assets/index/简历red.png" alt="">
+                            <div class="info">
+                                <div class="info-title">简历</div>
+                                <div class="info-desc">去看看我的经历</div>
+                            </div>
+                            <div class="icon icon-arrow">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+                                    <path d="M10.55 7.58332H1.16663V6.41665H10.55L7.75415 3.62082L8.5791 2.79587L12.1645 6.3813C12.5062 6.72299 12.5062 7.27701 12.1645 7.61873L8.5791 11.2042L7.75415 10.3792L10.55 7.58332Z" fill="#B3B3C1"></path>
+                                </svg>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <Footer />
+
+    <script is:inline>
+        const options = {
+            strings: [
+                ">_ 欢 迎 来 到 我 的 主 页  ^1000",
+                ">_ and let's explore it now ^1000",
+            ],
+            typeSpeed: 50,
+            backSpeed: 20,
+            startDelay: 300,
+            loop: true,
+            showCursor: false,
+        };
+        const typed = new Typed('#typed', options);
+    </script>
+</Layout>

@@ -1,0 +1,144 @@
+---
+import '../styles/style.scss';
+import { ClientRouter } from 'astro:transitions';
+
+interface Props {
+	title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="zh-CN" style="color-scheme: dark;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{title}</title>
+    <link rel="shortcut icon" href="/assets/public/favicon.svg"/>
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js" is:inline></script>
+    <ClientRouter />
+</head>
+<body>
+    <canvas class="fireworks" transition:persist></canvas>
+    
+    <slot />
+
+    <div class="widget">
+        <div class="shape-light"></div>
+        <div class="shape-star">
+            <div class="rising-stars rising-stars-visible">
+                <div style="height:1px;width:1px"></div>
+                <div style="height:2px;width:2px"></div>
+                <div style="height:1px;width:1px"></div>
+            </div>
+        </div>
+        <div class="shape-earth"></div>
+    </div>
+
+    <script src="/js/anime.js" is:inline></script>
+    <script src="/js/firework.js" is:inline></script>
+
+    <script>
+        document.addEventListener('astro:page-load', () => {
+            initMagicalHover();
+            initEmailCopy();
+            initMobileMenu();
+        });
+
+        function initMagicalHover() {
+            // 这里的逻辑已经通过下面的全局监听器实现了
+        }
+
+        // 全局只添加一次监听器
+        if (!(window as any).magicalHoverInitialized) {
+            window.addEventListener("mousemove", (e) => {
+                document.querySelectorAll<HTMLElement>(".magical").forEach(element => {
+                    if (!element.querySelector(".show")) {
+                        element.insertAdjacentHTML("beforeend", "<div class='show'></div>");
+                    }
+                    const rect = element.getBoundingClientRect();
+                    const offsetX = e.clientX - rect.left;
+                    const offsetY = e.clientY - rect.top;
+                    element.style.setProperty("--mouse-x", `${offsetX}px`);
+                    element.style.setProperty("--mouse-y", `${offsetY}px`);
+
+                    const hoverElement = element.querySelector<HTMLElement>(".show");
+                    if (hoverElement) {
+                        hoverElement.style.opacity = (offsetX >= 0 && offsetX <= element.clientWidth && offsetY >= 0 && offsetY <= element.clientHeight) ? "1" : "0";
+                    }
+                });
+            });
+            (window as any).magicalHoverInitialized = true;
+        }
+
+        function initEmailCopy() {
+            const emailCopied = document.getElementById('emailCopied');
+            if (emailCopied) {
+                let timeoutId: number | undefined;
+                emailCopied.addEventListener("click", () => {
+                    clearTimeout(timeoutId);
+                    const inputElement = document.createElement("input");
+                    inputElement.value = emailCopied.textContent ?? "";
+                    document.body.appendChild(inputElement);
+                    inputElement.select();
+                    document.execCommand("copy");
+                    document.body.removeChild(inputElement);
+                    
+                    const copiedElement = document.querySelector('.copied') as HTMLElement;
+                    if (copiedElement) {
+                        copiedElement.style.opacity = "1";
+                        timeoutId = setTimeout(() => {
+                            copiedElement.style.opacity = "0";
+                        }, 1000);
+                    }
+                });
+            }
+        }
+
+        function initMobileMenu() {
+            const menuExpand = document.getElementById("menu-expand");
+            const menuPanel = document.getElementById("menu-panel");
+            if (menuExpand && menuPanel) {
+                let isMenuOpen = false;
+                menuExpand.addEventListener("click", (event) => {
+                    event.stopPropagation();
+                    if (!isMenuOpen) {
+                        menuPanel.style.left = "40px";
+                        menuPanel.style.transition = "left .5s";
+                    } else {
+                        menuPanel.style.left = "100vw";
+                        menuPanel.style.transition = "left .5s";
+                    }
+                    isMenuOpen = !isMenuOpen;
+                    menuExpand.classList.toggle("active");
+
+                    if (menuExpand.children[0]) {
+                        (menuExpand.children[0] as HTMLElement).style.transition = "transform .5s";
+                        (menuExpand.children[0] as HTMLElement).style.transform = isMenuOpen ? "rotate(45deg)" : "rotate(0deg)";
+                    }
+
+                    menuExpand.style.pointerEvents = "none";
+                    menuPanel.addEventListener("transitionend", () => {
+                        menuExpand.style.pointerEvents = "auto";
+                        menuPanel.style.transition = "none";
+                    }, { once: true });
+                });
+
+                document.addEventListener("click", (event) => {
+                    if (isMenuOpen && event.target !== menuExpand && event.target !== menuPanel) {
+                        menuPanel.style.left = "100vw";
+                        menuPanel.style.transition = "left .5s";
+                        isMenuOpen = false;
+                        menuExpand.classList.remove("active");
+                        if (menuExpand.children[0]) {
+                            (menuExpand.children[0] as HTMLElement).style.transition = "transform .5s";
+                            (menuExpand.children[0] as HTMLElement).style.transform = "rotate(0deg)";
+                        }
+                    }
+                });
+            }
+        }
+    </script>
+</body>
+</html>

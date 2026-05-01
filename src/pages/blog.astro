@@ -1,0 +1,41 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Tobias - 知识库">
+    <Navbar activeTab="blog" />
+    
+    <div class="blog">
+        <div class="blog-left">
+            <div class="blog-left-line"><img src="/assets/blog/line-dot.svg"></div>
+        </div>
+        <div class="blog-list">
+            <div class="item">
+                <a href="https://www.yuque.com/u33035953/layiz6?# 《UI》" target="_blank">
+                    <div class="text">
+                        <div class="title-area">
+                            <div class="title">
+                                <div class="name">我的知识花园</div>
+                                <div class="link"> ↗</div>
+                            </div>
+                            <div class="tag">✨</div>
+                        </div>
+                        <div class="desc">你可以了解我在沉淀设计资产方面的相关经验、设计工作日积月累的实战经验、作为重度观影爱好者的无聊记录、对这个世界充满敬畏而收集的奇思妙想。</div>
+                    </div>
+                    <div class="info">
+                        <div class="info-avatar"><img src="/assets/blog/avatar.svg"></div>
+                        <div class="info-name">Tobias</div>
+                        <div class="info-time">2025-10-17</div>
+                    </div>
+                </a>
+                <div class="content-divider"></div>
+            </div>
+        </div>
+    </div>
+
+    <Footer />
+
+
+</Layout>

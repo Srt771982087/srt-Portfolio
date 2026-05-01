@@ -1,0 +1,31 @@
+---
+interface Props {
+    activeTab: 'home' | 'work' | 'blog' | 'about';
+}
+
+const { activeTab } = Astro.props;
+---
+
+<div class="head">
+    <div class="main">
+        <a href="/" class="logo"><img src="/assets/public/logo_text.svg"></a>
+        <div class="menu">
+            <li class={`magical btn ${activeTab === 'home' ? 'nav' : ''}`}><a href="/">主页</a></li>
+            <li class={`magical btn ${activeTab === 'work' ? 'nav' : ''}`}><a href="/work">项目</a></li>
+            <li class={`magical btn ${activeTab === 'blog' ? 'nav' : ''}`}><a href="/blog">知识库</a></li>
+            <li class={`magical btn ${activeTab === 'about' ? 'nav' : ''}`}><a href="/about">简历</a></li>
+        </div>
+        <div class="menu" id="menu-expand">
+            <li class="magical btn skin" id="menu-expand-child"><i class="icon menu-icon"></i></li>
+        </div>
+        <div id="menu-panel">
+            <div class="menu-panel-content">
+                <li class={`magical btn ${activeTab === 'home' ? 'nav' : ''}`}><a href="/">主页</a></li>
+                <li class={`magical btn ${activeTab === 'work' ? 'nav' : ''}`}><a href="/work">项目</a></li>
+                <li class={`magical btn ${activeTab === 'blog' ? 'nav' : ''}`}><a href="/blog">知识库</a></li>
+                <li class={`magical btn ${activeTab === 'about' ? 'nav' : ''}`}><a href="/about">简历</a></li>
+            </div>
+        </div>
+    </div>
+    <blockquote><img src="/assets/public/logo.svg"></blockquote>
+</div>
