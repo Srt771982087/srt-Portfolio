@@ -53,7 +53,9 @@ const { title } = Astro.props;
         // 全局只添加一次监听器
         if (!(window as any).magicalHoverInitialized) {
             window.addEventListener("mousemove", (e) => {
-                document.querySelectorAll<HTMLElement>(".magical").forEach(element => {
+                const magicalElements = document.querySelectorAll(".magical");
+                magicalElements.forEach(el => {
+                    const element = el as HTMLElement;
                     if (!element.querySelector(".show")) {
                         element.insertAdjacentHTML("beforeend", "<div class='show'></div>");
                     }
@@ -63,7 +65,7 @@ const { title } = Astro.props;
                     element.style.setProperty("--mouse-x", `${offsetX}px`);
                     element.style.setProperty("--mouse-y", `${offsetY}px`);
 
-                    const hoverElement = element.querySelector<HTMLElement>(".show");
+                    const hoverElement = element.querySelector(".show") as HTMLElement | null;
                     if (hoverElement) {
                         hoverElement.style.opacity = (offsetX >= 0 && offsetX <= element.clientWidth && offsetY >= 0 && offsetY <= element.clientHeight) ? "1" : "0";
                     }

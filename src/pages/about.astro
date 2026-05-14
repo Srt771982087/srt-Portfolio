@@ -1,22 +1,26 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import Navbar from '../components/Navbar.astro';
-import Footer from '../components/Footer.astro';
+import Layout from "../layouts/Layout.astro";
+import Navbar from "../components/Navbar.astro";
+import Footer from "../components/Footer.astro";
 ---
 
-<Layout title="Tobias - 简历">
+<Layout title="Orange - 简历">
     <Navbar activeTab="about" />
-    
+
     <div class="about">
         <div class="about-top">
-            <div class="about-name">袁帅</div>
+            <div class="about-name">石若彤</div>
             <div class="about-info">
                 <div class="about-info-left">
                     <div class="about-info-title">专业概述</div>
-                    <div class="introduce-desc">
-                        一名热衷于探索设计系统、无障碍设计与设计工程化的UI/UX设计师。拥有在AI产品中从0到1构建设计规范、推进Design Tokens落地、独立负责核心功能设计的实战经验。善于以结构化思维驱动设计，并在设计与开发之间建立高效沟通。<br><br>设计方法: 结构化设计思维、设计系统、数据驱动、用户体验设计、无障碍设计<br>设计工具: Figma, Sketch, Adobe Creative Suite (Ps, Ai, Ae)
-                        <br>原型与交付: Prototyping, Design Tokens, 动效设计与代码化交付<br>
-                        技术认知: 了解 Ant Design / T-Design, 了解 VUE / React 前端框架
+                    <div class="introduce-desc" style="line-height: 28px;">
+                        UX/UI设计师，意向岗位：体验设计师 / UI / UX。<br />
+                        具备界面设计组件库搭建、视觉规范、动效设计构思与AI辅助设计的实战经验。通过多个大型项目验证了从0到1构建设计规范、主导双端体验优化和软硬件协同交互的能力。<br
+                        /><br />
+                        <b>核心技能：</b> Figma(界面设计/组件库搭建)、UE/AI/PS(视觉设计/图标设计)、AE/XD(交互动效/原型迭代)、Procreate(手绘能力)<br
+                        />
+                        <b>附加技能：</b> Rhino/Blender/C4D(3D建模)、Xmind/Excel/Spss(数据分析)、Claude
+                        Code/Lovable/Coze/GPT(AI工具)
                     </div>
                 </div>
                 <div class="about-info-right">
@@ -25,17 +29,28 @@ import Footer from '../components/Footer.astro';
                         <div class="contact-desc">
                             <div class="list">
                                 <div class="list-label">Email：</div>
-                                <div class="list-value" id="email" tabindex="0" role="button"  title="点击复制邮箱">
-                                    <a id="emailCopied">1665002128@qq.com</a>
+                                <div
+                                    class="list-value"
+                                    id="email"
+                                    tabindex="0"
+                                    role="button"
+                                    title="点击复制邮箱"
+                                >
+                                    <a id="emailCopied">771982087@qq.com</a>
                                 </div>
-                                <span class="list-value copied">copied&nbsp;✓</span>
+                                <span class="list-value copied"
+                                    >copied&nbsp;✓</span
+                                >
                             </div>
                             <div class="list">
                                 <div class="list-label">微信：</div>
                                 <div class="list-value">
-                                    <a class="tooltip">TobiasSchmidt_
+                                    <a class="tooltip"
+                                        >Amydwx-
                                         <div class="tooltip-box">
-                                            <img src="/assets/about/wechat.jpg">
+                                            <img
+                                                src="/assets/about/wechat.jpg"
+                                            />
                                         </div>
                                     </a>
                                 </div>
@@ -45,8 +60,19 @@ import Footer from '../components/Footer.astro';
                     <div class="resume">
                         <div class="about-info-title resume-title">简历</div>
                         <div class="resume-desc">
-                            <div class="resume-desc-helptext">点击下载我的简历(PDF & 1MB)</div>
-                            <div class="magical btn resume-btn" style="border-radius: 9999px; overflow: hidden;"><a href="/assets/Tobias_Resume.pdf" download="Tobias_Resume.pdf" target="_blank" style="border-radius: 9999px;">下载</a></div>
+                            <div class="resume-desc-helptext">
+                                点击下载我的简历(PDF)
+                            </div>
+                            <div
+                                class="magical btn resume-btn"
+                                style="border-radius: 9999px; overflow: hidden;"
+                            >
+                                <a
+                                    href="/assets/about/srt.pdf"
+                                    download="srt.pdf"
+                                    target="_blank"
+                                    style="border-radius: 9999px;">下载</a>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -57,107 +83,276 @@ import Footer from '../components/Footer.astro';
                 <div class="list-00">
                     <div class="magical power-card-number">
                         <a>
-                            <div class="card-title">1</div>
-                            <div class="card-text">工作经历</div>
+                            <div class="card-title">2</div>
+                            <div class="card-text">教育经历</div>
                         </a>
                     </div>
                     <div class="magical power-card-number">
                         <a>
-                            <div class="card-title">4</div>
-                            <div class="card-text">项目</div>
+                            <div class="card-title">2</div>
+                            <div class="card-text">实习经历</div>
                         </a>
                     </div>
                     <div class="magical power-card-number">
                         <a>
-                            <div class="card-title">20⁺</div>
-                            <div class="card-text">知识库文章</div>
+                            <div class="card-title">3</div>
+                            <div class="card-text">主导项目</div>
+                        </a>
+                    </div>
+                    <div class="magical power-card-number">
+                        <a>
+                            <div class="card-title">15⁺</div>
+                            <div class="card-text">掌握软件</div>
                         </a>
                     </div>
                 </div>
                 <div class="list-01">
                     <div class="magical power-card">
                         <a>
-                            <div class="card-img" style="background-image: url('/assets/about/abstract.svg')"></div>
-                            <div class="card-text">理论知识</div>
+                            <div
+                                class="card-img"
+                                style="background-image: url('/assets/about/abstract.svg')"
+                            >
+                            </div>
+                            <div class="card-text">视觉设计</div>
                         </a>
                     </div>
                     <div class="magical power-card">
                         <a>
-                            <div class="card-img" style="background-image: url('/assets/about/menu.svg')"></div>
-                            <div class="card-text">用户分析</div>
+                            <div
+                                class="card-img"
+                                style="background-image: url('/assets/about/menu.svg')"
+                            >
+                            </div>
+                            <div class="card-text">界面交互</div>
                         </a>
                     </div>
                     <div class="magical power-card">
                         <a>
-                            <div class="card-img" style="background-image: url('/assets/about/code.svg')"></div>
-                            <div class="card-text">一点点代码</div>
+                            <div
+                                class="card-img"
+                                style="background-image: url('/assets/about/code.svg')"
+                            >
+                            </div>
+                            <div class="card-text">交互动效</div>
                         </a>
                     </div>
                     <div class="magical power-card">
                         <a>
-                            <div class="card-img" style="background-image: url('/assets/about/pin.svg')"></div>
-                            <div class="card-text">强大的自学能力</div>
+                            <div
+                                class="card-img"
+                                style="background-image: url('/assets/about/pin.svg')"
+                            >
+                            </div>
+                            <div class="card-text">3D建模</div>
                         </a>
                     </div>
                     <div class="magical power-card">
                         <a>
-                            <div class="card-img" style="background-image: url('/assets/about/pen.svg')"></div>
-                            <div class="card-text">设计能力</div>
+                            <div
+                                class="card-img"
+                                style="background-image: url('/assets/about/pen.svg')"
+                            >
+                            </div>
+                            <div class="card-text">手绘能力</div>
                         </a>
                     </div>
                 </div>
             </div>
         </div>
         <div class="about-bottom">
+            <div class="about-info-title" style="margin-bottom: 32px;">
+                教育经历
+            </div>
+            <div class="experience" style="margin-bottom: 64px;">
+                <div class="item">
+                    <div class="time">❖ 2023.09 - 2026.06</div>
+                    <div class="name">
+                        <div class="company">湖北工业大学</div>
+                        <div class="job">工业设计 | 研究生</div>
+                    </div>
+                    <div class="project-experience">
+                        <div class="item">
+                            <div class="desc">
+                                <ul>
+                                    <li>
+                                        <b>个人成绩：</b
+                                        >在校成绩排名持续保级前15%。获得23、24学年一等奖学金、25年三等奖学金、优秀研究生等多项荣誉。
+                                    </li>
+                                    <li>
+                                        <b>主要课程：</b
+                                        >交互设计研究、机械结构分析、人机交互设计课程、产品设计与创新。
+                                    </li>
+                                    <li>
+                                        <b>在校经历：</b
+                                        >通过国家级设计竞赛奖项验证设计实践能力，担任院系助管、体育部部长，统筹多场校级活动落地，具备优秀的跨团队协调与项目推进能力。
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="time">❖ 2018.09 - 2022.06</div>
+                    <div class="name">
+                        <div class="company">山东艺术学院</div>
+                        <div class="job">工艺美术 | 本科</div>
+                    </div>
+                    <div class="project-experience">
+                        <div class="item">
+                            <div class="desc">
+                                <ul>
+                                    <li>
+                                        <b>个人成绩：</b
+                                        >专业能力持续保持专业前10%，连续三年获校级二等奖学金、紫金金奖、优秀毕业设计、优秀共青团员等荣誉。
+                                    </li>
+                                    <li>
+                                        <b>主要课程：</b
+                                        >3D建模、产品造型设计、综合材料、工艺落地实现等课程。
+                                    </li>
+                                    <li>
+                                        <b>校园经历：</b
+                                        >担任班级学习委员、团支书，具备优秀的任务对接与落地执行能力。
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-info-title" style="margin-bottom: 32px;">
+                工作及项目经历
+            </div>
             <div class="experience">
                 <div class="item">
-                    <div class="time">❖ 2025.04 ~ 07</div>
+                    <div class="time">❖ 2025.10 - 2026.02</div>
                     <div class="name">
-                        <div class="company"><a href="" target="_blank">上海韩创网络科技有限公司 ↗</a></div>
-                        <div class="job">UI/UX 设计师 </div>
+                        <div class="company">网易</div>
+                        <div class="job">体验设计师</div>
                     </div>
                     <div class="project-experience">
                         <div class="item">
+                            <div class="title">工作职责</div>
                             <div class="desc">
                                 <ul>
-                                    <li>参与AI产品的设计系统建设与体验优化，从中掌握了Design Tokens落地、数据驱动设计、跨团队协作等实战方法。通过两个项目的迭代实践，完成从界面执行到体系化设计思维的转变，成长为能以结构化思维推进落地的UX/UI设计师。<br><br>需求挖掘与文档输出：深度调研公职人员、央国企职工、内容创作者等核心用户群体需求，梳理 “会议纪要效率低”“转写后整理繁琐” 等场景痛点，输出“产品需求文档”</li>
+                                    <li>
+                                        主导日常玩法、社交系统、季节礼包等模块原型图设计，适配双端操作习惯；
+                                    </li>
+                                    <li>
+                                        协同研发、产品、运营等多团队推进设计落地，输出20+份交互文档，明确组件规范与异常场景处理方案，有效降低跨角色沟通偏差，推动功能落地周期缩短20%；
+                                    </li>
+                                    <li>
+                                        搭建并维护双端交互组件库，梳理统一视觉与交互规范，新增11个标准化组件，提升组件复用率，减少重复设计工作量30%。
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="title">核心项目：梦幻西游</div>
+                            <div class="desc">
+                                <ul>
+                                    <li>
+                                        <b>项目概况：</b
+                                        >国民级经典国风回合制网游，拥有端手游全矩阵布局，依托成熟社交体系、完整经济生态与长线内容迭代，有长周期、用户体量庞大的游戏
+                                        IP。
+                                    </li>
+                                    <li>
+                                        <b>双端交互界面设计转换：</b>负责产品
+                                        PC/HT
+                                        双端UI与人机交互全流程设计，聚焦用户高频使用模块，定制差异化交互方案，优化信息架构与操作路径。
+                                    </li>
+                                    <li>
+                                        <b>多部门协作文档输出：</b
+                                        >输出标准化交互设计文档数余份，明确核心规范，有效降低跨团队研发理解偏差，全流程把控设计落地质量。
+                                    </li>
+                                    <li>
+                                        <b>承担双端组件库维护：</b
+                                        >梳理高频复用组件，统一视觉风格与交互规范，新增11个标准化组件，减少重复设计工作量30%。
+                                    </li>
                                 </ul>
                             </div>
                         </div>
                     </div>
                 </div>
                 <div class="item">
-                    <div class="time">❖ 2025.04 ~ 2025.07</div>
+                    <div class="time">❖ 2025.04 - 2025.10</div>
                     <div class="name">
-                        <div class="company"><a href="https://itingnao.com/" target="_blank">听脑AI ↗</a></div>
-                        <div class="job">UI/UX 设计师</div>
+                        <div class="company">上海韩创</div>
+                        <div class="job">UX/UI设计师</div>
                     </div>
                     <div class="project-experience">
                         <div class="item">
-                            <div class="title">听脑AI</div>
+                            <div class="title">工作职责</div>
                             <div class="desc">
                                 <ul>
-                                    <li>负责针对新用户流失问题的体验重设计。通过用户路径分析与关键行为追踪，发现核心功能发现率低是主要痛点。据此重构引导与主界面布局，将用户首次使用的转化率提升约30%，显著降低了初期流失率。</li>
+                                    <li>
+                                        负责 AI
+                                        硬件产品Tincard及产品交互双端设计，针对产品“功能入口隐蔽”“多场景适配不足”问题搭建分层级信息架构，优化核心功能操作流程，减少30%操作步骤，用户核心功能定位时长缩短40%。
+                                    </li>
+                                    <li>
+                                        跟进产品核心功能从设计到上线的全流程，输出《功能体验优化报告》推动2轮产品迭代，助力核心用户付费续费率提升12%。
+                                    </li>
                                 </ul>
                             </div>
                         </div>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="time">❖ 2025.07 ~ 2025.10</div>
-                    <div class="name">
-                        <div class="company"><a href="https://ihuadai.cn/" target="_blank">话袋AI ↗</a></div>
-                        <div class="job">UI/UX 设计师</div>
-                    </div>
-                    <div class="project-experience">
                         <div class="item">
-                            <div class="title">话袋AI</div>
+                            <div class="title">
+                                核心项目：<a
+                                    href="https://itingnao.com/"
+                                    target="_blank"
+                                    style="text-decoration: underline;"
+                                    >听脑AI ↗</a>
+                            </div>
                             <div class="desc">
                                 <ul>
-                                    <li>负责项目UI设计全流程交付，推动设计系统与组件库落地;</li>
-                                    <li>主导设计系统建设：制定颜色、字体、间距等规范，协同开发完成 Design Tokens 落地，形成跨端统一组件库，提升协作与交付效率;</li>
-                                    <li>重塑AI助手体验：优化交互逻辑，使助手能基于个人笔记进行智能分析，将其从通用问答工具升级为个性化知识助理，显著提升留存率与粘性;</li>
-                                    <li>优化核心功能界面：独立设计「AI总结链接内容」与「AI录音转写」功能，统一卡片样式与阅读体验，降低用户认知负担;</li>
+                                    <li>
+                                        <b>项目概况：</b>听脑
+                                        AI是一款集语音实时转写、智能分人纪要、多语言翻译于一体的智能语音办公服务平台。
+                                    </li>
+                                    <li>
+                                        <b>问题定位：</b
+                                        >通过5WHY沟通方法、桌面调研、用户研究、田野调查确定了用户在APP中的痛点。
+                                    </li>
+                                    <li>
+                                        <b>核心功能信息层级重构：</b
+                                        >强化转写、纪要等核心功能的视觉焦点，将转写入口调整至首页顶部核心区域，引导用户快速定位。
+                                    </li>
+                                    <li>
+                                        <b>人机交互路径简化：</b
+                                        >针对转写过程、纪要编辑等高频场景，设计轻量化操作反馈，优化用户操作认知成本。
+                                    </li>
+                                    <li>
+                                        <b>软硬件协同交互完善：</b
+                                        >设计APP与硬件Tingcard的状态同步机制，实现进度、电量、连接状态的实时双向反馈。
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="title">
+                                核心项目：<a
+                                    href="https://ihuadai.cn/"
+                                    target="_blank"
+                                    style="text-decoration: underline;"
+                                    >话袋AI ↗</a>
+                            </div>
+                            <div class="desc">
+                                <ul>
+                                    <li>
+                                        <b>项目概况：</b>话袋
+                                        AI是面向泛用户的轻量化语音笔记与对话式
+                                        AI助手平台，主打语音秒记、AI整理与对话交互。
+                                    </li>
+                                    <li>
+                                        <b>设计系统与组件库从0到1搭建：</b
+                                        >主导搭建适配话袋
+                                        AI的设计系统与组件库。基于原子设计体系，统一视觉规范、交互逻辑与响应式适配规则。
+                                    </li>
+                                    <li>
+                                        <b>用户问题诊断与机会挖掘：</b
+                                        >基于行为数据、流失用户访谈与竞品分析，绘制用户旅程地图梳理痛点，定位信息架构混乱、AI功能感知弱、首次使用门槛高三大核心问题。
+                                    </li>
                                 </ul>
                             </div>
                         </div>
@@ -168,6 +363,4 @@ import Footer from '../components/Footer.astro';
     </div>
 
     <Footer />
-
-
 </Layout>

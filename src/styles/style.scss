@@ -62,6 +62,11 @@
     text-decoration: unset;
 }
 
+b, strong {
+    font-size: inherit;
+    font-weight: bold;
+}
+
 $color-brand-default: #6361DC;
 $color-text-body-primary: #E8E8F6;
 $color-text-body-secondary: #B3B3C1;
@@ -489,7 +494,7 @@ body {
         .title {
             display: flex;
             justify-content: center;
-            align-items: flex-start;
+            align-items: baseline;
             gap: 8px;
 
             * {
@@ -1303,9 +1308,9 @@ body {
                         gap: 16px;
 
                         .title {
-                            font-size: 14px;
-                            line-height: 24px;
-                            font-weight: 500;
+                            font-size: 16px;
+                            line-height: 28px;
+                            font-weight: 700;
                             background: linear-gradient(180deg, $color-text-body-primary 0%, rgba($color-text-body-primary, 0.72) 100%);
                             background-clip: text;
                             -webkit-background-clip: text;
